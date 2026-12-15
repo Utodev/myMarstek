@@ -1,6 +1,7 @@
 # Solo se versionan las fuentes y la documentación: se ignora todo lo demás.
 /*
 !/.gitignore
+!/LICENSE
 !/myMarstek.lpi
 !/myMarstek.lpr
 !/myMarstek.ico
