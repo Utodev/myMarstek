@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/LICENSE
+!/installer/
 !/myMarstek.lpi
 !/myMarstek.lpr
 !/myMarstek.ico
