@@ -1,8 +1,6 @@
 # Solo se versionan las fuentes y la documentación: se ignora todo lo demás.
 /*
 !/.gitignore
-!/README.md
-!/CLAUDE.MD
 !/myMarstek.lpi
 !/myMarstek.lpr
 !/myMarstek.ico
@@ -15,3 +13,7 @@
 !/lang/build_tsv.py
 !/lang/gen_lang.py
 !/lang/tr_gl_ca_eu.py
+
+# Ningún Markdown se versiona
+*.md
+*.MD
