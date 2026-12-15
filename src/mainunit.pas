@@ -116,7 +116,7 @@ var
 implementation
 
 uses
-  LCLIntf, SysPlatform, History, HistoryForm, ControlDlg, HelpDlg{$IFDEF WINDOWS}, Windows{$ENDIF};
+  LCLIntf, FileInfo, SysPlatform, History, HistoryForm, ControlDlg, HelpDlg{$IFDEF WINDOWS}, Windows{$ENDIF};
 
 const
   IMG_GRAY = 0;
@@ -1102,10 +1102,35 @@ begin
   ShowApiHelp(Self);
 end;
 
-procedure TMainForm.MnuAbout(Sender: TObject);
+{ Versión del producto (ProductVersion) leída de los recursos del propio ejecutable;
+  se define en myMarstek.lpi (Opciones del proyecto → Información de versión). }
+function AppVersion: string;
+var
+  FI: TFileVersionInfo;
 begin
+  Result := '';
+  FI := TFileVersionInfo.Create(nil);
+  try
+    try
+      FI.ReadFileInfo;
+      Result := FI.VersionStrings.Values['ProductVersion'];
+    except
+      Result := '';
+    end;
+  finally
+    FI.Free;
+  end;
+end;
+
+procedure TMainForm.MnuAbout(Sender: TObject);
+var
+  Ver: string;
+begin
+  Ver := AppVersion;
+  if Ver <> '' then
+    Ver := ' ' + Format(Tr('versión %s'), [Ver]);
   MessageDlg(Tr('Acerca de myMarstek'),
-    'myMarstek - ' + Tr('Monitor y control de baterías Marstek Venus') + LineEnding + LineEnding +
+    'myMarstek' + Ver + ' - ' + Tr('Monitor y control de baterías Marstek Venus') + LineEnding + LineEnding +
     Tr('Consulta una o varias baterías por su API local (UDP), muestra el estado, la energía y el historial, y permite cambiar el modo de trabajo.') +
     LineEnding + LineEnding + Format(Tr('Configuración: %s'), [ConfigFileName]), mtInformation, [mbOK], 0);
 end;

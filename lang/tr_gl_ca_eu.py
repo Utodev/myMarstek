@@ -90,6 +90,7 @@ X = {
 "Conexión correcta.%sEquipo: %s%sCarga: %s %%%sCapacidad: %s Wh": ("Conexión correcta.%sEquipo: %s%sCarga: %s %%%sCapacidade: %s Wh", "Connexió correcta.%sEquip: %s%sCàrrega: %s %%%sCapacitat: %s Wh", "Konexioa zuzena.%sGailua: %s%sKarga: %s %%%sEdukiera: %s Wh"),
 "Configuración guardada": ("Configuración gardada", "Configuració desada", "Konfigurazioa gordeta"),
 "Configuración: %s": ("Configuración: %s", "Configuració: %s", "Konfigurazioa: %s"),
+"versión %s": ("versión %s", "versió %s", "%s bertsioa"),
 "Consulta detenida": ("Consulta detida", "Consulta aturada", "Kontsulta geldituta"),
 "Consulta una o varias baterías por su API local (UDP), muestra el estado, la energía y el historial, y permite cambiar el modo de trabajo.": ("Consulta unha ou varias baterías pola súa API local (UDP), amosa o estado, a enerxía e o historial, e permite cambiar o modo de traballo.", "Consulta una o diverses bateries per la seva API local (UDP), mostra l'estat, l'energia i l'historial, i permet canviar el mode de treball.", "Bateria bat edo gehiago kontsultatzen ditu beren API lokalaren bidez (UDP), egoera, energia eta historia erakusten ditu, eta lan-modua aldatzeko aukera ematen du."),
 "Consultar esta batería": ("Consultar esta batería", "Consulta aquesta bateria", "Kontsultatu bateria hau"),

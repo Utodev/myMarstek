@@ -1,6 +1,6 @@
 { Generado por lang/gen_lang.py desde lang/translations.tsv: no editar a mano }
 const
-  LangTable: array[0..258] of array[TLangCode] of string = (
+  LangTable: array[0..259] of array[TLangCode] of string = (
     ('%s (today)', '%s (hoy)', '%s (aujourd''hui)', '%s (oggi)', '%s (heute)', '%s (vandaag)', '%s (azi)', '%s (hoje)', '%s (hoxe)', '%s (avui)', '%s (gaur)'),
     ('%s is not responding', '%s no responde', '%s ne répond pas', '%s non risponde', '%s antwortet nicht', '%s reageert niet', '%s nu răspunde', '%s não responde', '%s non responde', '%s no respon', '%s: ez du erantzuten'),
     ('%s: no reply after %d attempts (%s)', '%s sin respuesta tras %d intentos (%s)', '%s : pas de réponse après %d tentatives (%s)', '%s: nessuna risposta dopo %d tentativi (%s)', '%s: keine Antwort nach %d Versuchen (%s)', '%s: geen antwoord na %d pogingen (%s)', '%s: niciun răspuns după %d încercări (%s)', '%s: sem resposta após %d tentativas (%s)', '%s sen resposta tras %d intentos (%s)', '%s sense resposta després de %d intents (%s)', '%s: erantzunik ez %d saiakeraren ondoren (%s)'),
@@ -255,6 +255,7 @@ const
     ('Miscellaneous', 'Varios', 'Divers', 'Varie', 'Verschiedenes', 'Overig', 'Diverse', 'Diversos', 'Varios', 'Diversos', 'Bestelakoak'),
     ('View &replies of current...', 'Ver &respuestas de la actual...', 'Voir les &réponses de l''actuelle...', 'Vedi &risposte di quella attuale...', '&Antworten der aktuellen anzeigen...', '&Antwoorden van huidige bekijken...', 'Vezi &răspunsurile celei curente...', 'Ver &respostas da atual...', 'Ver &respostas da actual...', 'Mostra les &respostes de l''actual...', 'Ikusi uneko bateriaren &erantzunak...'),
     ('View log', 'Ver registro', 'Voir le journal', 'Vedi registro', 'Protokoll anzeigen', 'Logboek bekijken', 'Vezi jurnalul', 'Ver registo', 'Ver rexistro', 'Mostra el registre', 'Ikusi erregistroa'),
+    ('version %s', 'versión %s', 'version %s', 'versione %s', 'Version %s', 'versie %s', 'versiunea %s', 'versão %s', 'versión %s', 'versió %s', '%s bertsioa'),
     ('Log viewer', 'Visor del registro', 'Visionneuse du journal', 'Visualizzatore registro', 'Protokollanzeige', 'Logboekviewer', 'Vizualizator jurnal', 'Visualizador do registo', 'Visor do rexistro', 'Visor del registre', 'Erregistro-ikustailea'),
     ('W', 'X', 'M', 'M', 'Mi', 'Wo', 'Mi', 'Q', 'M', 'Dc', 'Az'),
     ('Remove battery "%s"? (saved history is not deleted)', '¿Eliminar la batería "%s"? (el historial guardado no se borra)', 'Supprimer la batterie « %s » ? (l''historique enregistré n''est pas effacé)', 'Eliminare la batteria "%s"? (la cronologia salvata non viene cancellata)', 'Batterie "%s" entfernen? (gespeicherter Verlauf bleibt erhalten)', 'Accu "%s" verwijderen? (opgeslagen geschiedenis blijft bewaard)', 'Eliminați bateria „%s”? (istoricul salvat nu se șterge)', 'Eliminar a bateria "%s"? (o histórico guardado não é apagado)', 'Eliminar a batería "%s"? (o historial gardado non se borra)', 'Voleu eliminar la bateria «%s»? (l''historial desat no s''esborra)', '"%s" bateria ezabatu? (gordetako historia ez da ezabatzen)'),
